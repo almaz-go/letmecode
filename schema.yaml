@@ -1,0 +1,6 @@
+entity: ExampleEntity
+fields:
+  - name: ID
+    type: string
+  - name: CreatedAt
+    type: time.Time

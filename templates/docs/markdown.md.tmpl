@@ -1,0 +1,13 @@
+# Entity Documentation: {{.Entity}}
+
+This file is auto-generated. Below is the data schema for `{{.Entity}}`.
+
+## Fields Table
+| Field Name | Data Type |
+|---|---|
+{{- range .Fields }}
+| **{{.Name}}** | `{{.Type}}` |
+{{- end }}
+
+---
+*Powered by letmecode engine*

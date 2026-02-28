@@ -1,0 +1,39 @@
+
+package repository
+
+
+
+import (
+
+	"context"
+
+	"database/sql"
+
+)
+
+
+
+// {{.Entity}} represents the data model.
+
+type {{.Entity}} struct {
+
+{{- range .Fields }}
+
+	{{.Name}} {{.Type}}
+
+{{- end }}
+
+}
+
+
+
+// {{.Entity}}Repository defines the interface for database operations.
+
+type {{.Entity}}Repository interface {
+
+	Create(ctx context.Context, item *{{.Entity}}) error
+
+	GetByID(ctx context.Context, id string) (*{{.Entity}}, error)
+
+}
+

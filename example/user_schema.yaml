@@ -1,0 +1,8 @@
+entity: User
+fields:
+  - name: ID
+    type: string
+  - name: Email
+    type: string
+  - name: CreatedAt
+    type: time.Time
